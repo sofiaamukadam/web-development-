@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login | CSMS</title>
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="left-section">
+            <h1>
+                Welcome<br>
+                <span>Student!</span>
+            </h1>
+
+            <p>
+                Sign in to access your college dashboard,
+                attendance, examinations, results and fees.
+            </p>
+
+        </div>
+
+
+        <div class="right-section">
+
+            <h2>Student Login</h2>
+
+            <p class="subtitle">
+                Enter your credentials to continue
+            </p>
+
+    <label>Enter you full name </label>
+
+    <input
+        type="text"
+        name="Student name "
+        placeholder="FirstName MiddleName LastName"
+        required
+    >
+    <label>Enter your Email</label>
+    <input
+        type="Email"
+        name="Email "
+        placeholder="examplemail@gmail.com"
+        required
+    >
+     <label>Enter your password</label>
+    <input
+        type="password"
+        name="password "
+        placeholder="char+num+specialchar"
+        required
+    >
+      <fieldset>
+      <legend>Select Gender</legend>
+     <div>
+    <input type="radio" id="Female" name="gender" value="Female" checked>
+    <label for="Female">Female</label>
+  </div>
+  <div>
+    <input type="radio" id="Male" name="gender" value="Male">
+    <label for="Male">Male</label>
+  </div>
+  <div>
+    <input type="radio" id="Other" name="gender" value="Other">
+    <label for="Other">Other</label>
+  </div>
+</fieldset>
+    <button type="submit" class="login-btn">
+        Login
+    </button>
+</form>
+
+            <div class="back">
+                <a href="/">← Back to Home</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
